@@ -206,7 +206,7 @@ const DATA = {
       year: 2026,
       tags: ["AWS Cloud"],
       status: "in-progress",
-      progress: 60,
+      progress: 90,
       summary:
         "Develop and deploy a serverless full-stack task management application that allows users to register, authenticate, create, update, retrieve, and delete tasks. Integrate AWS Lambda, API Gateway, and DynamoDB for backend services, with Amazon S3 and CloudFront for frontend hosting and content delivery.",
       stack: ["React.js", "JavaScript", "Node.js", "AWS Lambda", "API Gateway", "DynamoDB", "Amazon S3", "CloudFront", "Amazon Cognito"],
@@ -217,7 +217,7 @@ const DATA = {
       year: 2026,
       tags: ["AWS Cloud"],
       status: "in-progress",
-      progress: 0,
+      progress: 10,
       summary:
         "Build an automated cloud deployment pipeline using AWS CloudFormation and GitHub Actions. Provision AWS infrastructure through reusable Infrastructure as Code templates and automate application testing and deployment to EC2 instances whenever changes are pushed to GitHub. Implement monitoring and secure IAM permissions to demonstrate practical DevOps workflows.",
       stack: ["AWS CloudFormation", "Amazon EC2", "AWS IAM", "Amazon CloudWatch", "GitHub Actions", "Git", "Linux", "Bash", "Python"],
